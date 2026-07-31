@@ -1,0 +1,323 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#D4AF37;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:17px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#D4AF37;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("background.jpeg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.hero-content input{
+    width:350px;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    outline:none;
+}
+
+.hero-content button{
+    margin-top:20px;
+    padding:12px 35px;
+    border:none;
+    border-radius:6px;
+    background:#D4AF37;
+    color:black;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-content button:hover{
+    background:#B8860B;
+}
+
+/* Menu */
+
+.menu{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.menu h2{
+    font-size:38px;
+    margin-bottom:40px;
+    color:#111;
+}
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.card{
+    width:260px;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+.card p{
+    padding:10px;
+    color:#555;
+}
+
+.card h4{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+.card button{
+    margin-bottom:20px;
+    padding:10px 25px;
+    border:none;
+    background:#111;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#D4AF37;
+    color:black;
+}
+
+/* Offers */
+
+.offers{
+    background:#111;
+    color:white;
+    padding:70px;
+    text-align:center;
+}
+
+.offers h2{
+    color:#D4AF37;
+    margin-bottom:40px;
+}
+
+.offer-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.offer-box{
+    background:#222;
+    width:250px;
+    padding:25px;
+    border-radius:10px;
+    border:2px solid #D4AF37;
+}
+
+.offer-box h3{
+    color:#D4AF37;
+    margin-bottom:10px;
+}
+
+/* Reviews */
+
+.reviews{
+    padding:70px;
+    text-align:center;
+}
+
+.reviews h2{
+    margin-bottom:40px;
+}
+
+.review-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.review{
+    width:280px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.review h3{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.review p{
+    color:#555;
+    margin-bottom:10px;
+}
+
+/* Contact */
+
+.contact{
+    background:#fafafa;
+    padding:70px;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:30px;
+}
+
+.contact form{
+    width:450px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    outline:none;
+}
+
+.contact button{
+    width:100%;
+    padding:12px;
+    background:#111;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.contact button:hover{
+    background:#D4AF37;
+    color:black;
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+footer h3{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+footer hr{
+    width:70%;
+    margin:20px auto;
+    border:1px solid #444;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.hero-content input{
+    width:280px;
+}
+
+.contact form{
+    width:90%;
+}
+
+}
